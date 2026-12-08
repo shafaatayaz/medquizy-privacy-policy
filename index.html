@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — MedQuizy</title>
-<meta name="description" content="Privacy Policy for MedQuizy, an offline clinical board review app for 1st and 2nd year MBBS and USMLE Step 1 students.">
+<meta name="description" content="Privacy Policy for MedQuizy, a clinical board review app that works offline, for 1st and 2nd year MBBS and USMLE Step 1 students.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -175,7 +175,7 @@
       </svg>
     </span>
     <h1>Privacy Policy</h1>
-    <p class="subline">MedQuizy — Clinical Board Review · Last updated 25 September 2026</p>
+    <p class="subline">MedQuizy — Clinical Board Review · Last updated 8 December 2026</p>
   </header>
 
   <div class="glance">
@@ -183,7 +183,7 @@
     <ul>
       <li>Your quiz history, scores, and saved questions stay on your device — we never see them.</li>
       <li>There's no account to create and no tracking: no advertising identifiers, no analytics that follow you.</li>
-      <li>When the app generates a practice question, only a subject name like "Human Physiology" is sent out — nothing personal ever leaves your phone.</li>
+      <li>Only if you ask the app to generate practice questions, your study year and subject names (like "Human Physiology") are sent to Google's Gemini AI service — never your name, an account, or your quiz history.</li>
     </ul>
   </div>
 
@@ -201,30 +201,34 @@
         <tr><th>Quiz attempts &amp; scores</th><td>Which questions you've answered and your test percentages.</td></tr>
         <tr><th>Saved bookmarks</th><td>Questions you've flagged to revisit.</td></tr>
         <tr><th>Spaced repetition data</th><td>Missed questions queued up for review.</td></tr>
+        <tr><th>AI-generated questions</th><td>Practice questions the app generated for you, saved so you can use them again.</td></tr>
+        <tr><th>Settings &amp; best scores</th><td>Your chosen study year and timing mode, how many quizzes you've completed, and your best score in each subject.</td></tr>
       </tbody>
     </table>
-    <p>This data is stored in a private SQLite (Room) database that lives locally on your phone. We have no server that receives it, and no way to see it.</p>
+    <p>This data is stored in a private database and a settings file that live locally on your phone. We have no server that receives it, and no way to see it.</p>
   </section>
 
   <section>
     <h2>AI-generated practice questions</h2>
-    <p>When you request a dynamically generated board-style question, the app sends a request to a third-party AI service to produce it. That request contains only an academic discipline parameter — for example, "Human Physiology" — so the model knows what subject to write a question about.</p>
-    <p>No personal data, device identifiers, or quiz history is included in that request. The AI service has no way to connect the question it generates back to you.</p>
+    <p>Most of MedQuizy works offline, using the questions built into the app. Only when you ask the app to generate a new set of practice questions does it send a request over the internet to Google's Gemini AI service to write them. That request contains only your study year (1st or 2nd year) and the subject and topic names you chose — for example, "Human Physiology" — so the model knows what to write questions about.</p>
+    <p>It does not include your name, email address, device identifiers, or quiz history, and MedQuizy has no account that could link a request to you. Like any internet request, it does reach Google's servers together with your IP address, and Google handles it under its own terms and privacy policy for the Gemini API. If you're offline or never use this feature, nothing is sent and the app uses its built-in questions.</p>
   </section>
 
   <section>
     <h2>No advertising or tracking</h2>
-    <p>MedQuizy doesn't include advertising SDKs, analytics trackers, or crash-reporting tools that phone home with an identifier. Nothing about your usage is collected, sold, or shared with advertisers or data brokers — because nothing is collected off your device in the first place.</p>
+    <p>MedQuizy doesn't include advertising SDKs, analytics trackers, or crash-reporting tools that phone home with an identifier. Nothing about your usage is sold or shared with advertisers or data brokers. The only information that leaves your phone because of MedQuizy is the AI question request described above.</p>
+    <p>Separately, Google Play may show us anonymous crash and performance reports from phones whose owners chose to share diagnostics with Google. Those reports come from Google Play, not from code inside MedQuizy.</p>
   </section>
 
   <section>
     <h2>Data storage &amp; your control</h2>
-    <p>Because everything lives locally, you're already in full control of it. Clearing the app's data or uninstalling MedQuizy permanently deletes your quiz history, bookmarks, and spaced-repetition progress — there's no backup copy on our end to worry about.</p>
+    <p>Because everything lives locally, you're already in full control of it. Clearing the app's data or uninstalling MedQuizy deletes your quiz history, bookmarks, and spaced-repetition progress from your phone — we keep no copy on our end.</p>
+    <p>One thing to know: if you use Android's built-in Google backup, your phone may keep a copy of this data in your own Google account and restore it when you reinstall the app or set up a new phone. That copy belongs to you and we can't see it. You can turn it off in your phone's Google backup settings.</p>
   </section>
 
   <section>
     <h2>Children's privacy</h2>
-    <p>MedQuizy is built for 1st and 2nd year MBBS/MD undergraduate medical students and is not directed at children. We don't knowingly collect information from children, and given the app's offline, account-free design, no personal information is collected from any user regardless of age.</p>
+    <p>MedQuizy is built for 1st and 2nd year MBBS/MD undergraduate medical students and is not directed at children. We don't knowingly collect information from children, and given the app's account-free design, we collect no personal information from any user regardless of age.</p>
   </section>
 
   <section>
@@ -238,7 +242,7 @@
   </section>
 
   <footer>
-    <p>MedQuizy · Developed by Shafaat (Clinical Software Engineering) · Effective 25 September 2026</p>
+    <p>MedQuizy · Developed by Shafaat (Clinical Software Engineering) · Effective 8 December 2026</p>
   </footer>
 
 </div>
